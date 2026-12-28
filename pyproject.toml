@@ -125,6 +125,23 @@ test-dry-run = [
   "pip install -r extra/requirements-mitiq.txt --dry-run",
 ]
  
+[tool.hatch.envs.test-prism-q]
+detached = true
+dependencies = [
+  "jupyter",
+  "matplotlib",
+  "pytest",
+  "qiskit-braket-provider",
+  "testbook",
+]
+
+[tool.hatch.envs.test-prism-q.scripts]
+test = [
+  "pip install -r extra/requirements-prism-q.txt",
+  'python -m ipykernel install --user --name "conda_braket" --display-name "conda_braket"',
+  "pytest -ra -q --durations=0 test/integ_tests/test_all_notebooks.py -k Verifying_Large_Scale_Cluster_States {args}",
+]
+
 [tool.pytest.ini_options]
 markers = [
     "mitiq: tests that require mitiq",

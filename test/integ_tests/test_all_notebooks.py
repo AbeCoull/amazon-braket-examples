@@ -1,3 +1,4 @@
+import importlib.util
 import logging
 import os
 import re
@@ -57,6 +58,10 @@ if (
 # cudaq is only available on linux; requirements.txt pins it with sys_platform=="linux"
 if sys.platform != "linux":
     EXCLUDED_NOTEBOOKS.append("0_Getting_started_with_CUDA-Q.ipynb")
+
+# Reason: requires PRISM-Q, an optional dependency (see extra/requirements-prism-q.txt)
+if importlib.util.find_spec("prism_q") is None:
+    EXCLUDED_NOTEBOOKS.append("Verifying_Large_Scale_Cluster_States.ipynb")
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)

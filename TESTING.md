@@ -111,3 +111,10 @@ The mitiq examples exist in their own hatch environment. To run them, use:
 hatch env create mitiq-test 
 hatch run test-mitiq:test
 ```
+
+## Testing the PRISM-Q example
+
+PRISM-Q is an optional dependency, listed in `extra/requirements-prism-q.txt`. The main test run skips the notebook that uses it. To test that notebook, use:
+```
+hatch run test-prism-q:test
+```

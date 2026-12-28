@@ -140,6 +140,14 @@
         "content": "  This notebook serves as a reference of OpenQASM features supported by Braket with the LocalSimulator."
     },
 
+    "Verifying large-scale entangled states with Amazon Braket": {
+        "index_abbrv": "VLSCS",
+        "index_terms": ["cluster states", "graph states", "stabilizers", "state verification", "matrix product states", "simulators"],
+        "categories": ["simulators"],
+        "location": "examples/braket_features/Verifying_Large_Scale_Cluster_States.ipynb",
+        "content": "  This tutorial shows how to check a 100-qubit cluster state using only two measurement settings. You will learn how to find a faulty entangling gate, estimate its phase error, and tell it apart from noise on the other gates."
+    },
+
     "Simulating noise on Amazon Braket": {
         "index_abbrv": "SN",
         "index_terms" : ["simulators"], 

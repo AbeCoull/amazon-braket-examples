@@ -172,6 +172,10 @@ Welcome to the primary repository for Amazon Braket examples and tutorials. Lear
 
   This notebook serves as a reference of OpenQASM features supported by Braket with the LocalSimulator.
 
+-  [**Verifying large-scale entangled states with Amazon Braket**](examples/braket_features/Verifying_Large_Scale_Cluster_States.ipynb) [(VLSCS)](#index_VLSCS)<a name="VLSCS"></a>
+
+  This tutorial shows how to check a 100-qubit cluster state using only two measurement settings. You will learn how to find a faulty entangling gate, estimate its phase error, and tell it apart from noise on the other gates.
+
 -  [**Running on Local Simulator**](examples/analog_hamiltonian_simulation/05_Running_Analog_Hamiltonian_Simulation_with_local_simulator.ipynb) [(RLS)](#index_RLS)<a name="RLS"></a>
 
   This tutorial shows how to test and debug an analog Hamiltonian simulation (AHS) program on the local simulator before submitting it to a QPU. It introduces several features of the local simulator that will be useful to streamline this testing process.
@@ -617,6 +621,7 @@ Welcome to the primary repository for Amazon Braket examples and tutorials. Lear
  | benchmarking |  [Barrier](#Barrier)| <br>
  | calibration |  [NM](#NM)<a name="index_NM"></a>, [AQQD](#AQQD), [NGC](#NGC), [LEmu](#LEmu)<a name="index_LEmu"></a>| <br>
  | chemistry  |  [VQEChem](#VQEChem)<a name="index_VQEChem"></a>, [HGV](#HGV)<a name="index_HGV"></a>| <br>
+ | cluster states |  [VLSCS](#VLSCS)<a name="index_VLSCS"></a>| <br>
  | compilation |  [RQCQ](#RQCQ), [VC](#VC)<a name="index_VC"></a>, [Barrier](#Barrier), [AQQD](#AQQD), [CBQBP](#CBQBP)<a name="index_CBQBP"></a>, [NGPQis](#NGPQis)<a name="index_NGPQis"></a>, [TQCBr](#TQCBr)<a name="index_TQCBr"></a>, [EmuQis](#EmuQis)<a name="index_EmuQis"></a>| <br>
  | connectivity |  [VC](#VC), [AQQD](#AQQD)| <br>
  | container  |  [BYOC](#BYOC)<a name="index_BYOC"></a>, [ESHJ](#ESHJ)<a name="index_ESHJ"></a>, [CHJS](#CHJS)<a name="index_CHJS"></a>| <br>
@@ -633,6 +638,7 @@ Welcome to the primary repository for Amazon Braket examples and tutorials. Lear
  | gates      |  [IQMNG](#IQMNG)<a name="index_IQMNG"></a>, [BSQG](#BSQG)| <br>
  | gpus       |  [PTQML](#PTQML)<a name="index_PTQML"></a>, [SQPG](#SQPG), [PSG](#PSG), [DSVSG](#DSVSG)| <br>
  | graph      |  [MIS](#MIS), [MWIS](#MWIS)| <br>
+ | graph states |  [VLSCS](#VLSCS)| <br>
  | hamiltonian |  [QAOA](#QAOA), [VQEChem](#VQEChem), [VQETFIM](#VQETFIM)<a name="index_VQETFIM"></a>, [NQD](#NQD), [QNES](#QNES)<a name="index_QNES"></a>, [GOQ](#GOQ)<a name="index_GOQ"></a>, [HGV](#HGV), [AGC](#AGC), [GSAHS](#GSAHS), [GSA](#GSA), [OPRS](#OPRS), [PTA](#PTA), [MIS](#MIS), [RLS](#RLS), [SPL](#SPL), [SLGRA](#SLGRA), [MWIS](#MWIS), [PSG](#PSG), [DSVSG](#DSVSG), [GSPrS](#GSPrS)<a name="index_GSPrS"></a>, [EVPrS](#EVPrS), [EMWm](#EMWm), [AQEMW](#AQEMW), [MEOQis](#MEOQis)<a name="index_MEOQis"></a>, [BNPQis](#BNPQis)| <br>
  | hybrid job |  [GSHJ](#GSHJ), [QMLHJ](#QMLHJ)<a name="index_QMLHJ"></a>, [QHJP](#QHJP)<a name="index_QHJP"></a>, [BYOC](#BYOC), [ESHJ](#ESHJ), [PTQML](#PTQML), [QNES](#QNES), [RJNHJ](#RJNHJ)<a name="index_RJNHJ"></a>, [CHJS](#CHJS), [CPL](#CPL)<a name="index_CPL"></a>, [GOQ](#GOQ), [HGV](#HGV), [HCQJ](#HCQJ), [SQPG](#SQPG), [HJQis](#HJQis)<a name="index_HJQis"></a>| <br>
  | hybrid jobs |  [HJQis](#HJQis)| <br>
@@ -642,6 +648,7 @@ Welcome to the primary repository for Amazon Braket examples and tutorials. Lear
  | job        |  [RQCQ](#RQCQ), [GSHJ](#GSHJ), [QMLHJ](#QMLHJ), [QHJP](#QHJP), [BYOC](#BYOC), [ESHJ](#ESHJ), [PTQML](#PTQML), [QNES](#QNES), [RJNHJ](#RJNHJ), [CHJS](#CHJS), [CPL](#CPL), [GOQ](#GOQ), [HGV](#HGV), [HCQJ](#HCQJ), [SQPG](#SQPG), [PSG](#PSG), [DSVSG](#DSVSG), [IntroSL](#IntroSL), [OvQBP](#OvQBP)<a name="index_OvQBP"></a>, [HJQis](#HJQis)| <br>
  | kraus      |  [GSOQ](#GSOQ), [SN](#SN)<a name="index_SN"></a>, [SNCP](#SNCP)<a name="index_SNCP"></a>| <br>
  | local simulator |  [RQCS](#RQCS)<a name="index_RQCS"></a>, [ESHJ](#ESHJ), [CGPPL](#CGPPL)<a name="index_CGPPL"></a>, [RLS](#RLS), [SPL](#SPL)| <br>
+ | matrix product states |  [VLSCS](#VLSCS)| <br>
  | mitiq      |  [GSm](#GSm), [REMm](#REMm), [ZNEm](#ZNEm), [TPS](#TPS), [EMWm](#EMWm)| <br>
  | model      |  [VQETFIM](#VQETFIM)| <br>
  | moments    |  [DDQC](#DDQC)| <br>
@@ -674,7 +681,9 @@ Welcome to the primary repository for Amazon Braket examples and tutorials. Lear
  | sampler    |  [BNPQis](#BNPQis)| <br>
  | shots      |  [GSPrS](#GSPrS)| <br>
  | simons     |  [Simon](#Simon)<a name="index_Simon"></a>| <br>
- | simulators |  [RQCS](#RQCS), [AOQLS](#AOQLS), [SN](#SN)| <br>
+ | simulators |  [RQCS](#RQCS), [AOQLS](#AOQLS), [VLSCS](#VLSCS), [SN](#SN)| <br>
+ | stabilizers |  [VLSCS](#VLSCS)| <br>
+ | state verification |  [VLSCS](#VLSCS)| <br>
  | subroutine |  [Grover](#Grover), [QAA](#QAA), [QFT](#QFT), [QPE](#QPE), [AOQLS](#AOQLS), [IonNG](#IonNG)| <br>
  | superdense |  [SC](#SC)| <br>
  | task       |  [RQCQ](#RQCQ), [SC](#SC), [DDQC](#DDQC), [GSOQ](#GSOQ), [GNQT](#GNQT), [Grover](#Grover), [RNG](#RNG), [GSHJ](#GSHJ), [CHJS](#CHJS), [AQQD](#AQQD), [CPL](#CPL), [TRU](#TRU), [AGC](#AGC), [GSA](#GSA), [PTA](#PTA)| <br>

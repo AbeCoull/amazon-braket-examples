@@ -59,3 +59,8 @@ jobs:
         HATCH_INSTALLER: uv
       run: |
         hatch run test-mitiq:test
+    - name: Run PRISM-Q tests
+      env:
+        HATCH_INSTALLER: uv
+      run: |
+        hatch run test-prism-q:test

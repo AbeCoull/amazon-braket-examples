@@ -1,0 +1,1 @@
+prism-q[braket]==0.41.0
